@@ -1,0 +1,5 @@
+# Admin panel password hash — created on the server, never committed.
+.admin-password
+
+# Local editor/tooling config.
+.claude/
