@@ -13,8 +13,8 @@ obfuscation), so it expects that checkout as a sibling directory on the server.
 
 `pez.io/rope-matcher` → wherever. Links live in [`links.txt`](links.txt); there's
 no database. Edit that file and push (then `git pull` on the server), or use the
-admin panel at `/admin.php`, which edits the same file and commits and pushes it
-for you.
+admin panel at [pez.io/admin](https://pez.io/admin), which edits the same file
+and commits and pushes it for you.
 
 Redirects are `302` and uncached, so a typo'd destination never sticks in
 anyone's browser.

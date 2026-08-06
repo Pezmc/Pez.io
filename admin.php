@@ -22,6 +22,12 @@ header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex, nofollow');
 header('Referrer-Policy: no-referrer');
 
+// Reached as /admin or /admin.php; redirect back to whichever was used so the
+// address bar doesn't change under the user. Anything else redirects to the
+// canonical path rather than echoing the request back into a Location header.
+$requestPath = strtok((string) ($_SERVER['REQUEST_URI'] ?? ''), '?');
+$selfPath = preg_match('#^/admin(\.php)?/?$#', $requestPath) ? $requestPath : '/admin.php';
+
 $passwordHash = is_readable(PASSWORD_FILE) ? trim(file_get_contents(PASSWORD_FILE)) : '';
 $loggedIn = !empty($_SESSION['shortener_admin']);
 $notice = null;
@@ -44,7 +50,7 @@ if (isset($_POST['action']) && $_POST['action'] === 'login') {
   if (password_verify(isset($_POST['password']) ? $_POST['password'] : '', $passwordHash)) {
     session_regenerate_id(true);
     $_SESSION['shortener_admin'] = true;
-    header('Location: admin.php');
+    header('Location: ' . $selfPath);
     exit();
   }
 
@@ -55,7 +61,7 @@ if (isset($_POST['action']) && $_POST['action'] === 'login') {
 if (isset($_GET['logout'])) {
   $_SESSION = [];
   session_destroy();
-  header('Location: admin.php');
+  header('Location: ' . $selfPath);
   exit();
 }
 

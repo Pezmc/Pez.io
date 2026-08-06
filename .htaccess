@@ -10,6 +10,10 @@ RewriteRule ^links\.txt$ - [R=404,L]
 RewriteRule ^\.admin-password$ - [R=404,L]
 RewriteRule ^\.git(/|$) - [R=404,L]
 
+# Friendly alias for the admin panel. Must beat the catch-all below. [NC] so a
+# phone that autocapitalises "Admin" still lands on the panel.
+RewriteRule ^admin/?$ admin.php [NC,L]
+
 # Short links: anything that isn't a real file or directory goes to go.php,
 # which looks the slug up in links.txt. Must stay last.
 RewriteCond %{REQUEST_FILENAME} !-f
