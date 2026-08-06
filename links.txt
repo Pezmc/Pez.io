@@ -1,0 +1,9 @@
+# Pez.io short links
+#
+# One per line:  slug  https://destination
+# Blank lines and #-comments are ignored. Slugs are case-insensitive.
+#
+# Edit here and push (then `git pull` on the server), or use pez.io/admin.php
+# which edits this file and commits + pushes for you. Both are the same thing.
+
+rope-matcher  https://prismatic-granita-78add8.netlify.app
