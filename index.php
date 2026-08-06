@@ -24,7 +24,7 @@ $email = encodeToCharString('me@pez.io');
             <h1>Pez.io</h1>
             <h2 class="subtitle">
               The shorthand for
-              <a href="http://www.pezcuckow.com">www.pezcuckow.com</a>
+              <a href="https://www.pezcuckow.com">www.pezcuckow.com</a>
             </h2>
             <h3 class="subtitle">
               Get in touch:
@@ -48,13 +48,13 @@ $email = encodeToCharString('me@pez.io');
             </h3>
           </div>
         </div>
-        <a href="http://www.pezcuckow.com"><img src="assets/img/Pez.png" /></a>
+        <a href="https://www.pezcuckow.com"><img src="assets/img/Pez.png" /></a>
         <div class="row">
           <div class="col-sm-6 col-sm-offset-3">
             <p class="copyright">
               Copyright &copy;
-              <?php date('Y'); ?>
-              <a href="http://www.pezcuckow.com">Pez Cuckow</a>
+              <?php echo date('Y'); ?>
+              <a href="https://www.pezcuckow.com">Pez Cuckow</a>
             </p>
           </div>
         </div>
