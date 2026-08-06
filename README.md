@@ -8,8 +8,8 @@ Development of personal website, PR's are welcome if you spot any mistakes :-)
 database.
 
 Add one either by editing `links.txt` and pushing (then `git pull` on the server),
-or via the admin panel at `/admin.php`, which edits the same file and commits and
-pushes it for you.
+or via the admin panel at [pez.io/admin](https://pez.io/admin), which edits the same
+file and commits and pushes it for you.
 
 Redirects are `302` and sent uncached, so a typo'd destination is never stuck in
 anyone's browser.
