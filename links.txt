@@ -7,3 +7,5 @@
 # which edits this file and commits + pushes for you. Both are the same thing.
 
 rope-matcher  https://prismatic-granita-78add8.netlify.app
+tn-sale  https://shop.tsurineko.org/admin/resources/in_person_sales
+tn-shop  https://shop.tsurineko.org/
