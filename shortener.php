@@ -131,6 +131,11 @@ function slugProblem($slug)
     return 'That name is taken by a real file on the site, so it would never redirect.';
   }
 
+  // /admin is routed to the panel by .htaccess before the short-link catch-all.
+  if (in_array($slug, ['admin'], true)) {
+    return 'That name is reserved by the site, so it would never redirect.';
+  }
+
   return null;
 }
 
